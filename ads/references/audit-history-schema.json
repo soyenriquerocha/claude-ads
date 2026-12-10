@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/Hainrixz/claude-ads/blob/main/ads/references/audit-history-schema.json",
+  "$id": "https://github.com/soyenriquerocha/claude-ads/blob/main/ads/references/audit-history-schema.json",
   "title": "claude-ads audit history index",
   "description": "Shape of ~/.claude-ads/history/index.json — a summary log of every audit ever run, in chronological order. Full per-audit JSON snapshots live alongside as ~/.claude-ads/history/<platform>-<YYYYMMDDhhmmss>.json (each conforms to ads/references/audit-output-schema.json). /ads next uses this index to detect regressions, surface trends, and rank Quick Wins by recency.",
   "type": "object",

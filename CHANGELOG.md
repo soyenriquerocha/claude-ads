@@ -320,7 +320,7 @@ This release is a community fork. Maintained by [tododeia.com](https://tododeia.
 - Forked from upstream `claude-ads` v1.5.1 (MIT). Skill name and command prefix preserved (`/ads`) so existing muscle memory and docs still work.
 - Replaced upstream branding (community footer, author links, banner image) with a minimal "Maintained by tododeia.com" footer at the end of `ads/SKILL.md`.
 - README hero is text-only (no banner asset shipped in v2.0.0).
-- Repository moved to https://github.com/Hainrixz/claude-ads.
+- Repository moved to https://github.com/soyenriquerocha/claude-ads.
 
 ### Removed
 

@@ -12,7 +12,7 @@ $ErrorActionPreference = "Stop"
 function Main {
     $SkillDir = Join-Path $env:USERPROFILE ".claude\skills\ads"
     $AgentDir = Join-Path $env:USERPROFILE ".claude\agents"
-    $RepoUrl = "https://github.com/Hainrixz/claude-ads"
+    $RepoUrl = "https://github.com/soyenriquerocha/claude-ads"
 
     Write-Host "=================================="
     Write-Host "   Claude Ads - Installer"

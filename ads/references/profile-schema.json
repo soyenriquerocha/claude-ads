@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/Hainrixz/claude-ads/blob/main/ads/references/profile-schema.json",
+  "$id": "https://github.com/soyenriquerocha/claude-ads/blob/main/ads/references/profile-schema.json",
   "title": "claude-ads user profile",
   "description": "Shape of ~/.claude-ads/profile.json — persistent per-user context, platform connection state, and preferences. Read by every /ads command so the user never re-types their context. Written by /ads start and /ads start edit.",
   "type": "object",

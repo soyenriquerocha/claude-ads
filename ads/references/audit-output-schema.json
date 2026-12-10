@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/Hainrixz/claude-ads/ads/references/audit-output-schema.json",
+  "$id": "https://github.com/soyenriquerocha/claude-ads/ads/references/audit-output-schema.json",
   "title": "Claude Ads — Audit Agent Output",
   "description": "Canonical output schema every audit-* agent must emit alongside its human-readable markdown. The orchestrator (`ads/SKILL.md`) parses these JSON files to aggregate the cross-platform Ads Health Score. Adding a new audit platform = produce JSON that validates against this schema.",
   "type": "object",

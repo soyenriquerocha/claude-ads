@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/Hainrixz/claude-ads/blob/main/ads/references/conciencia-schema.json",
+  "$id": "https://github.com/soyenriquerocha/claude-ads/blob/main/ads/references/conciencia-schema.json",
   "title": "claude-ads campaign awareness (conciencia de campaña)",
   "description": "Shape of ~/.claude-ads/conciencia/<platform>-<campaign_id>.json — what Claude knows and does NOT know about the real business outcome of one campaign. Platform metrics come from audits / MCP / API / exports; business outcomes (conversations, qualified leads, closed deals, revenue, junk) come only from the user via dated check-ins. Unreported values stay null, never 0. Written by scripts/conciencia.py; read by /ads conciencia, /ads audit and /ads next.",
   "type": "object",

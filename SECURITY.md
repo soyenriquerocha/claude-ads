@@ -5,7 +5,7 @@
 If you discover a security vulnerability, please report it responsibly:
 
 1. **Do NOT open a public issue**
-2. Open a [GitHub Security Advisory](https://github.com/Hainrixz/claude-ads/security/advisories/new) on this repo
+2. Open a [GitHub Security Advisory](https://github.com/soyenriquerocha/claude-ads/security/advisories/new) on this repo
 
 We aim to acknowledge reports within **48 hours** and provide an estimated resolution timeline within **7 days**.
 

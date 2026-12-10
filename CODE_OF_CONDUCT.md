@@ -47,8 +47,8 @@ the project in public spaces.
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported
 to the project maintainer at:
 
-- **GitHub Issues**: [Open an issue](https://github.com/Hainrixz/claude-ads/issues)
-- **Private report**: [GitHub Security Advisory](https://github.com/Hainrixz/claude-ads/security/advisories/new)
+- **GitHub Issues**: [Open an issue](https://github.com/soyenriquerocha/claude-ads/issues)
+- **Private report**: [GitHub Security Advisory](https://github.com/soyenriquerocha/claude-ads/security/advisories/new)
 
 All complaints will be reviewed and investigated promptly and fairly.
 

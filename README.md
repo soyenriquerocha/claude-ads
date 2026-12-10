@@ -13,7 +13,7 @@
 [![Website](https://img.shields.io/badge/web-tododeia.com-1f6feb)](https://tododeia.com)
 [![Instagram](https://img.shields.io/badge/IG-%40soyenriquerocha-E4405F?logo=instagram)](https://instagram.com/soyenriquerocha)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-2.5.0-blue)](https://github.com/Hainrixz/claude-ads/releases)
+[![Version](https://img.shields.io/badge/version-2.5.0-blue)](https://github.com/soyenriquerocha/claude-ads/releases)
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-blue)](https://claude.ai/claude-code)
 
 ---
@@ -37,20 +37,20 @@ It's not a magic button that runs your ads for you. It's a senior-level reviewer
 **Plugin install (recommended)** — registers as a native Claude Code plugin with auto-updates:
 
 ```shell
-/plugin marketplace add Hainrixz/claude-ads
+/plugin marketplace add soyenriquerocha/claude-ads
 /plugin install claude-ads@tododeia-claude-ads
 ```
 
 **Or one-liner install (Unix / macOS / Linux):**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Hainrixz/claude-ads/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/claude-ads/main/install.sh | bash
 ```
 
 **Or one-liner install (Windows PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/Hainrixz/claude-ads/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/soyenriquerocha/claude-ads/main/install.ps1 | iex
 ```
 
 Then open Claude Code and run the first-time wizard:
@@ -396,12 +396,12 @@ First-class audit: **Meta · Google · TikTok** (YouTube video campaigns are cov
 
 ```bash
 # Unix / macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/Hainrixz/claude-ads/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/claude-ads/main/uninstall.sh | bash
 ```
 
 ```powershell
 # Windows PowerShell
-irm https://raw.githubusercontent.com/Hainrixz/claude-ads/main/uninstall.ps1 | iex
+irm https://raw.githubusercontent.com/soyenriquerocha/claude-ads/main/uninstall.ps1 | iex
 ```
 
 ---

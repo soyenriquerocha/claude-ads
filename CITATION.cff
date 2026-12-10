@@ -14,7 +14,7 @@ abstract: >
 authors:
   - alias: tododeia
     website: "https://tododeia.com"
-repository-code: "https://github.com/Hainrixz/claude-ads"
+repository-code: "https://github.com/soyenriquerocha/claude-ads"
 url: "https://tododeia.com"
 license: MIT
 version: "2.5.0"
