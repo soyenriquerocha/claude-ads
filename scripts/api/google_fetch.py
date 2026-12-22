@@ -30,7 +30,7 @@ Capa-2 (direct API) adapter. The output JSON is consumed by the
 - ``GOOGLE_ADS_REFRESH_TOKEN`` (required) — long-lived OAuth refresh token.
 - ``GOOGLE_ADS_LOGIN_CUSTOMER_ID`` (optional) — MCC customer ID without dashes
   (only needed if your refresh-token user accesses the account through an MCC).
-- ``GOOGLE_ADS_API_VERSION`` (optional) — defaults to ``v18``.
+- ``GOOGLE_ADS_API_VERSION`` (optional) — defaults to ``v26``.
 
 ## Usage
 
@@ -55,7 +55,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-DEFAULT_API_VERSION = "v18"
+DEFAULT_API_VERSION = "v26"
 OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
 ADS_API_BASE = "https://googleads.googleapis.com"
 
@@ -64,7 +64,7 @@ QUERIES: dict[str, str] = {
     "campaigns": """
         SELECT campaign.id, campaign.name, campaign.status, campaign.advertising_channel_type,
                campaign.advertising_channel_sub_type, campaign.bidding_strategy_type,
-               campaign.serving_status, campaign.start_date, campaign.end_date,
+               campaign.serving_status, campaign.start_date_time, campaign.end_date_time,
                campaign_budget.amount_micros, campaign_budget.delivery_method
         FROM campaign
         WHERE campaign.status != 'REMOVED'
